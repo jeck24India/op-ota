@@ -13139,12 +13139,12 @@
     },
     {
         "model": "OPPO Find X6 Pro",
-        "version": "PGEM10_16.0.5.1201(CN01)",
+        "version": "PGEM10_16.0.5.1301(CN01)",
         "codename": "PGEM10",
         "rom_type": "OTA",
-        "size": "8202.85 MB",
-        "md5": "6bbfc33f81015669cd95bbe7a3fce801",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=b6c9ae187395de855297df9a34cef11a&p=a6c78fdd375d888b3dce8efa169e31679777a9e0426f54f0d7bd00bac07e54c3bfee6bdfe27c6225ef6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a97d94276d168017ee7dbee&taste=0&supportDLTaste=0&mode=1&tr=manual&s=dd51ab91dea2f1b3dfb13f4cc01e91c8",
+        "size": "8186.29 MB",
+        "md5": "cbd0746e1212fe140b3ffdc57c24e7a1",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=b2694b0020523aa3ce8d4f9f48cb928b&p=a6c78fdd3654888b3fcedda74b9f34609e74fbb44b6654a6d7ec00bf912d0294ecee618fe32e6424bc3bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b166cd27d8131017f15c796&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0ce9eda0958981f476d5990bb3ea7695",
         "region": "cn"
     },
     {
@@ -13189,12 +13189,12 @@
     },
     {
         "model": "OPPO K10x",
-        "version": "PGGM10_14.0.0.3100(CN01)",
+        "version": "PGGM10_14.0.0.3200(CN01)",
         "codename": "PGGM10",
         "rom_type": "OTA",
-        "size": "6054.59 MB",
-        "md5": "4435dc588cef1bbe1bdb7c74673490bf",
-        "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-c51fbb12d4a7c65ecf513816e7476856/component-ota/26/09/03/5760758634f341148f6f1dbda5c6baab.zip",
+        "size": "6070.53 MB",
+        "md5": "0b25b97cf5941c619380674b4480e01d",
+        "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-ff4fcaf6105a35ad4d9706d37813f201/component-ota/26/11/23/b4f6252a78d741a29c8483fad20c3a30.zip",
         "region": "cn"
     },
     {
@@ -13379,12 +13379,12 @@
     },
     {
         "model": "OPPO A1 5G (2023)",
-        "version": "PHS110_14.0.0.3000(CN01)",
+        "version": "PHS110_14.0.0.3100(CN01)",
         "codename": "PHS110",
         "rom_type": "OTA",
-        "size": "6414.02 MB",
-        "md5": "bec15bb89e84487b104728993feab7df",
-        "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-cb1d58befd7ccc37993d4de84afaaf70/component-ota/26/07/19/04163a5b46004ecd999804060e910e4f.zip",
+        "size": "6430.48 MB",
+        "md5": "f025a4a042480f0b914d4abc9ffcca6e",
+        "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-cf4616328d22be87d4aa81e8495489ce/component-ota/26/11/20/e2fe7a59928540b596fb282c2fa8e84a.zip",
         "region": "cn"
     },
     {
@@ -13419,12 +13419,12 @@
     },
     {
         "model": "一加 Ace 2 Pro 国行版 / 原神派蒙主题礼盒",
-        "version": "PJA110_16.0.5.1201(CN01)",
+        "version": "PJA110_16.0.5.1301(CN01)",
         "codename": "PJA110",
         "rom_type": "OTA",
-        "size": "8038.78 MB",
-        "md5": "5bc58a8ba41c0a9d630056aa41f4f6dd",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=8f6d543a23d2b7c28c6d12f0e17aa87a&p=a6c78fdd375d888b30ced9f9449e37669678f4b34f3254f38dbe00b091795597edeb6addb5713674b532d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a9a792076d168017ee7dfa7&taste=0&supportDLTaste=0&mode=1&tr=manual&s=06d30add9ee94de0e08b90341232ca2d",
+        "size": "8021.95 MB",
+        "md5": "8c94b00ed89b650636d08fc1dd51d6b4",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=925f8e1a2486afc247e48396f95a291d&p=a6c78fdd365488883ace8ea742c96566c325fdb4423454f48cb903e9c72f59c0bfba628aef2e3573b56dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b191d337d8131017f15ccfd&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f597d11dec4a8d9988b48ba6b20625a3",
         "region": "cn"
     },
     {
@@ -13689,12 +13689,12 @@
     },
     {
         "model": "OPPO Reno13 Pro",
-        "version": "PKK110_16.0.5.1200(CN01)",
+        "version": "PKK110_16.0.5.1300(CN01)",
         "codename": "PKK110",
         "rom_type": "OTA",
-        "size": "8434.75 MB",
-        "md5": "558d4f495963352e2197d60627c9b71a",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=9e75cd679756096198ed0831d8ab6b29&p=a6c78fdd375d888a3dcedda6429732379176fee2196754a1d7e800be942b5094bcec67dfe6706474be3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a879efa76d168017ee7ca2c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7576465975a28f967372f1120539fa31",
+        "size": "8421.92 MB",
+        "md5": "1faae48db1a3d506c8bfbe61124e60bd",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=b254bf50d0fb02ef1dddb9091c756e5a&p=a6c78fdd3654888b31ced4a6479662309321fde9486654a285ea5ab19e2c5694ece965dbb22b6373b532d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b167bbe7d8131017f15c7c5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8b53345eae316e2c64af7a83f94fa1d0",
         "region": "cn"
     },
     {
@@ -13709,32 +13709,32 @@
     },
     {
         "model": "OPPO A5 5G (2025) / OPPO A6 Plus",
-        "version": "PKQ110_16.0.5.1200(CN01)",
+        "version": "PKQ110_16.0.5.1300(CN01)",
         "codename": "PKQ110",
         "rom_type": "OTA",
-        "size": "6492.15 MB",
-        "md5": "50d3953c8c373bc7983d9037df09c543",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=677a94e99ec6023edcd46ad760f3d8dd&p=a6c78fdd375d888b39ced5aa179c336dc378fee11b6f54f4d7ed5bbac0295991edbf62dfee293622eb3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a9a657c76d168017ee7df70&taste=0&supportDLTaste=0&mode=1&tr=manual&s=435c7ef1e0a14b77af783e3b57ff9eef",
+        "size": "6476.23 MB",
+        "md5": "83a4e9e119433ee1ac9e4f0b07fb045e",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=9d532cde10732e9a1a201f6a4f7cd468&p=a6c78fdd3654888b30ced4ab149a31629778ace7183754a381ea5ab99e7e589bede933dee27a3027ec3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1bad897d8131017f15cf61&taste=0&supportDLTaste=0&mode=1&tr=manual&s=96acaf4be829b0c5aa66d467d1b2a5c6",
         "region": "cn"
     },
     {
         "model": "OPPO Reno13",
-        "version": "PKM110_16.0.5.1200(CN01)",
+        "version": "PKM110_16.0.5.1300(CN01)",
         "codename": "PKM110",
         "rom_type": "OTA",
-        "size": "8428.96 MB",
-        "md5": "c60ad7100821ba65cbc40c1545bd705e",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=aa62d83c4215ec833eead8d02cd2da95&p=a6c78fdd3752888939cedaa84bca34659026fbb71c3454a185be5bbec52d5693e3bb63dde42d3826e938d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a879a5c76d168017ee7ca29&taste=0&supportDLTaste=0&mode=1&tr=manual&s=22943d2d6bf5ab68b1eeb088b2ccd0ce",
+        "size": "8415.85 MB",
+        "md5": "397842bc92806ee45c27ce432bca62f2",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=ee8f7d606f6fe7bb8ce9aa77776f6106&p=a6c78fdd3654888b3fce89fb40976337c175ace04e6654f381b85be9952c5697e2bb338fb3706324b86ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1bafa2350d39017fff6fbf&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8f83e47486ea5d6a3f849a14fe976908",
         "region": "cn"
     },
     {
         "model": "OPPO A3i",
-        "version": "PKL110_15.0.0.1900(CN01)",
+        "version": "PKL110_15.0.0.2000(CN01)",
         "codename": "PKL110",
         "rom_type": "OTA",
-        "size": "5394.78 MB",
-        "md5": "3918bca92d3ea870f96e0f8de0660e54",
-        "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-faf426b4252c92187b442959d6f92283/component-ota/26/08/20/39e8edd239f54a84b37c83b9e58ec208.zip",
+        "size": "5437.81 MB",
+        "md5": "0bd7f6776d5dfa5540c000c8e1e1c05d",
+        "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-41d589c6b1e2b4373a2f5fbb6f165155/component-ota/26/11/22/9208bfd49e444b1f918e61a9a6b1de36.zip",
         "region": "cn"
     },
     {
@@ -13759,12 +13759,12 @@
     },
     {
         "model": "OPPO Find X8 Ultra 卫星通信版",
-        "version": "PKU110_17.0.0.104(CN01)",
+        "version": "PKU110_17.0.1.201(CN01)",
         "codename": "PKU110",
         "rom_type": "OTA",
-        "size": "9427.94 MB",
-        "md5": "1c2187afca7c8df58488aacffe8c6ee4",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=9390848a2738b5a499221b241b76b4fb&p=a6c78fdd3655888a31cedefd45cc636d9f78ffb54b6f54f18cb600b0942f04c6b8b765d9e62b6224bc32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad1f9457d8131017f157191&taste=0&supportDLTaste=0&mode=1&tr=manual&s=debffd1fa45383cf6e8fa036cb1fbf70",
+        "size": "9516.29 MB",
+        "md5": "3b131c9fe5efca5cfdb65e318ae48538",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=d175f0574dfcb8e514181bdbdc57aa37&p=a6c78fdd3654888838ce8ca6149660629576f8e94c3254a1d4ef03ba922a56c0bcb6628fe3713773bf6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b16a1dd350d39017fff690f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=92b5270aca034d3c4383aae311e3a8b7",
         "region": "cn"
     },
     {
@@ -13839,12 +13839,12 @@
     },
     {
         "model": "一加 13T 国行版",
-        "version": "PKX110_17.0.0.104(CN01)",
+        "version": "PKX110_17.0.1.201(CN01)",
         "codename": "PKX110",
         "rom_type": "OTA",
-        "size": "8416.94 MB",
-        "md5": "d1df5ad81556cb07044d02cce6db843a",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=647fbe96026630b8254dff38a04c4d8d&p=a6c78fdd3655888b38ced5af17cd63609471aeb34f6254a1d1bf5ab09f7c029aeeb76a8ae0783820b93ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad305c67d8131017f157281&taste=0&supportDLTaste=0&mode=1&tr=manual&s=fa7d32da7c4815f29f698beba62371e4",
+        "size": "8503.19 MB",
+        "md5": "13fb8b11b71d8c68e22bdc77562782c8",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=3098be319f0ba1045f088f3f61180b2d&p=a6c78fdd3654888b38cedcad4198356c9671fcb41e6354a485ed03bd907e5192e8be678fe62e6322bf32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b191a757d8131017f15ccd8&taste=0&supportDLTaste=0&mode=1&tr=manual&s=dfc8c5b54a89bc766f0816f1038c7caf",
         "region": "cn"
     },
     {
@@ -14038,13 +14038,13 @@
         "region": "cn"
     },
     {
-        "model": "一加 Turbo 6V 国行版",
-        "version": "PLY110_16.0.10.600(CN01)",
+        "model": "一加 Turbo 6V 国行版 / 一加 Turbo 6Vs 国行版",
+        "version": "PLY110_17.0.0.102(CN01)",
         "codename": "PLY110",
         "rom_type": "OTA",
-        "size": "7521.69 MB",
-        "md5": "845125087b6a56b9784a8a6b6c891b54",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=74c339f3eea185e300f2d401b3a1f10a&p=a6c78fdd375c888b39cedbaa11cb62659771ffb04d3754f083ba5beb9e7e5492bcb931dee12b3176b43fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6accc6e976d168017ee80e30&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ccad9338a8c55b1f121b9134f1c353aa",
+        "size": "7784.02 MB",
+        "md5": "d732317e8185061ae455f8c96af26eb9",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=a202b2ebd53734e87b112243d34383ca&p=a6c78fdd3654888831ce88a74b9c3060c178ffb41f3754a5d7ba5abf9e7d52c1eeb834d3b470622fb96fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1918927d8131017f15ccd5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=031bf7cc330fb2b71b4c41a2732bfb1d",
         "region": "cn"
     },
     {
@@ -16894,42 +16894,42 @@
     },
     {
         "model": "OPPO A7 Pro",
-        "version": "PYE110_16.0.10.507(CN01)",
+        "version": "PYE110_16.0.10.901(CN01)",
         "codename": "PYE110",
         "rom_type": "OTA",
-        "size": "5989.55 MB",
-        "md5": "a8bd847dcc2da7304abdff0dcacf058e",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=91d4831d4ae16ace285d5c99235f6d04&p=a6c78fdd365588883fced9a844963267c675fbe91e6554f5d1b95ab99e2b55c0b9b966dcb47f6520bf6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ae2a294350d39017fff282f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b7370d79810c115050635a274b7154f8",
+        "size": "6035.06 MB",
+        "md5": "96f3c64f7dd92cd47402b0e1608f76ef",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=e404b73c82bd804cb57a18289c385899&p=a6c78fdd3654888830ce8ba945cc3167c125f8e21e6154f784be5ab8c27a0493eabc33dfe5706326b568d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1a5001350d39017fff6ec2&taste=0&supportDLTaste=0&mode=1&tr=manual&s=1f9c98f9b366aaac52e0259f169462ac",
         "region": "cn"
     },
     {
         "model": "OPPO Find X10",
-        "version": "PMW110_17.0.1.204(CN01)",
+        "version": "PMW110_17.0.2.301(CN01)",
         "codename": "PMW110",
         "rom_type": "OTA",
-        "size": "10368.63 MB",
-        "md5": "b4781489bfbea249f2b7fcf6c9d3ee92",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=cff64e12a2b7ac2e2d95bf8f5daad61f&p=a6c78fdd3654888b3cced4a64599656dc225abe34c6f54f5d7eb5bba9f2b59c3bbba6adee22c3276e939d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b02830f7d8131017f15afea&taste=0&supportDLTaste=0&mode=1&tr=manual&s=4ead851999e9ce644321959a74b308d3",
+        "size": "10479.81 MB",
+        "md5": "bee0d628786615dda4667bea2aedbbf1",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=14e2008ffbff43635ca5e597c90b5e8d&p=a6c78fdd365488883fce88aa459e3065c579fdb7483554a5d6e803ebc42d54c0b9b633d3e1293227bf32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1a49667d8131017f15ce0b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e61d7337130bb9b9503010e4918a07bf",
         "region": "cn"
     },
     {
         "model": "OPPO Find X10 E",
-        "version": "PNA110_17.0.1.203(CN01)",
+        "version": "PNA110_17.0.2.301(CN01)",
         "codename": "PNA110",
         "rom_type": "OTA",
-        "size": "8972.79 MB",
-        "md5": "80b6b475890afeee706ec57b66bb9117",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=d8027570d1f677913bb180c99ae56aac&p=a6c78fdd3654888b3bcedea740cb67609623fab34b6654f1d4b803e9912c5691e8e930dde0793971ef6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b02832a7d8131017f15afeb&taste=0&supportDLTaste=0&mode=1&tr=manual&s=776fae6873a469ac64fea79ea77e3fef",
+        "size": "9077.54 MB",
+        "md5": "b973371f42fbfab21ef1231a36fdec8b",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=22f4a85b476d88d00361c3a366042a89&p=a6c78fdd365488883fcedefa47963064c426f9b04b6254f38dbd5abe927a5997bfba66dbb27e3072ee3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1a47b1350d39017fff6e99&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ce947e42021459b98b148204a4aab43e",
         "region": "cn"
     },
     {
         "model": "OPPO Find X10 Pro Max",
-        "version": "PMX110_17.0.1.204(CN01)",
+        "version": "PMX110_17.0.2.301(CN01)",
         "codename": "PMX110",
         "rom_type": "OTA",
-        "size": "10799.3 MB",
-        "md5": "a6e025f1b4ea86b6d04a212af6892e57",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=9961ab085c284ab19cbfa0e3b8eb71d0&p=a6c78fdd3654888b3cce8ffa10ce63369423a8e64e6354ffd7b75bbe922856c4bebe378ee6796120b56fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b028301350d39017fff50dc&taste=0&supportDLTaste=0&mode=1&tr=manual&s=48d363e8cf9e526eaed3acf5ac98429c",
+        "size": "10901.9 MB",
+        "md5": "fac826690ca838589768351018cca045",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=82228715a3c5f58ba34f3391aab15f1e&p=a6c78fdd365488883fce8bab4b9e62359476f4e71e6154f1d7ef03edc57b53c1e9ee33deb12c3424e83bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1a499b7d8131017f15ce19&taste=0&supportDLTaste=0&mode=1&tr=manual&s=04ae893b124e2fda218b6f7ffbaa0b81",
         "region": "cn"
     },
     {
@@ -16945,12 +16945,12 @@
     },
     {
         "model": "OPPO K15s",
-        "version": "PYE130_16.0.10.507(CN01)",
+        "version": "PYE130_16.0.10.901(CN01)",
         "codename": "PYE130",
         "rom_type": "OTA",
-        "size": "5985.47 MB",
-        "md5": "68a9f867421c5946fdbbab2becb73f1d",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=4e42a0de8828bb2bb76b25688f5c67d3&p=a6c78fdd365588883fced9ac16cd6436c678afb54c6754f781e803ec937c0392b8ee36d3e47c6125e938d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ae5505f350d39017fff2bac&taste=0&supportDLTaste=0&mode=1&tr=manual&s=1a0f5f75397d14f385e32506d6369363",
+        "size": "6036.48 MB",
+        "md5": "494addac414b3b2c1e3f75b9935540e0",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=ffa08cea122e030aee3b3859ebc40d34&p=a6c78fdd3654888830ced9ae16983137c525a9e54e6354f586b603e9c37a5592edba338aee70642fb53ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1a50027d8131017f15ce29&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e2d4222f0c2b672394515a19f98093e5",
         "region": "cn"
     },
     {
@@ -17328,12 +17328,12 @@
     },
     {
         "model": "一加 Ace 7 国行版",
-        "version": "PYF110_17.0.1.203(CN01)",
+        "version": "PYF110_17.0.2.301(CN01)",
         "codename": "PYF110",
         "rom_type": "OTA",
-        "size": "9122.51 MB",
-        "md5": "f1b1cc63ae0ff69c09a6aeece9c22867",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=9797392cd6e98f255c0d06a7e4cc7d12&p=a6c78fdd3654888839cedffd469a3460c423fae91f6654a3d3ea5be9917a5193e2bb678ae52a6526ec32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0d30ca7d8131017f15bb0b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=78e73d248813013e30ed7453d63f77d0",
+        "size": "9110.9 MB",
+        "md5": "31af9a3fca101b9aff4fe0086261b5a7",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=745144311a530168339619bb2017fd69&p=a6c78fdd3657888a3aced4aa4a9d67639026fcb34d3554f2d0bf03b0962a02c7eabd62d9b22d3876b83ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1ba8c17d8131017f15cf57&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8fe1e6b170404e8d11bc628668737ec7",
         "region": "cn"
     },
     {
@@ -17794,12 +17794,12 @@
     },
     {
         "model": "OPPO Reno17",
-        "version": "PYK110_17.0.1.203(CN01)",
+        "version": "PYK110_17.0.2.301(CN01)",
         "codename": "PYK110",
         "rom_type": "OTA",
-        "size": "8934.38 MB",
-        "md5": "3f00ff2eaed50367a234675f6ef84f32",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=f57bf619e927f29d7773c019fdd971ba&p=a6c78fdd3654888838ce8bae139d336dc621f5e2486754a180b900bb937e5497b9ed37dee42e6173eb6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b07a6ef350d39017fff5768&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e6d0a757b7190e2db3196284f14d8ce1",
+        "size": "9026.65 MB",
+        "md5": "fedff75b9fdc598a0b9dae15d456955d",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=b45d6cff392a2c4b9b8d432daa06c181&p=a6c78fdd3657888a3bceddfc429639639426fae74a3754a5d3ed5ab99f2f00c1eab663dbe32e6426e83ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1be44f350d39017fff7061&taste=0&supportDLTaste=0&mode=1&tr=manual&s=4cb453d2edc133e0e3134df58cd357e1",
         "region": "cn"
     }
 ]
