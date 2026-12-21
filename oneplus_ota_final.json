@@ -345,12 +345,12 @@
     },
     {
         "model": "OPPO A3 Pro",
-        "version": "CPH2639_16.0.5.1300(EX01)",
+        "version": "CPH2639_16.0.5.1301(EX01)",
         "codename": "CPH2639",
         "rom_type": "OTA",
-        "size": "6259.0 MB",
-        "md5": "9103be2fdf635e950e5f29e55d232e7a",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=61cd93ff04339fbfea6af890740f4df5&p=f088224e0062138aa7bc92044436d464477f169c2867c0eb761d9e80c89fd63e1bb3634efa567fe2110b452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad889be7d8131017f1579e3&taste=0&supportDLTaste=0&mode=1&tr=manual&s=4881c9eae510ec3705fb023dd4e706d6",
+        "size": "6277.85 MB",
+        "md5": "2d5cc83a43ba7fb7f23792a758fd40aa",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=779fd8a8107b75863695468429af923b&p=f088224e016a1388a7bc905611678030122f42c17a62c0ef294fc6d49e91826517e56644af557dbd420b452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0d4c85350d39017fff5c52&taste=0&supportDLTaste=0&mode=1&tr=manual&s=19dd2ed5345d6acfc7a50cc82606f9a6",
         "region": "tw"
     },
     {
@@ -642,14 +642,13 @@
     },
     {
         "model": "OPPO A5",
-        "version": "CPH2735_16.0.5.1200(EX01)",
+        "version": "CPH2735_17.0.0.110(EX01)",
         "codename": "CPH2735",
         "rom_type": "OTA",
-        "size": "6578.58 MB",
-        "md5": "47bb061922e9e0fdea22fb437048b441",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=9cac2ddbfe57ab2420389107b6a7f083&p=f088224e00631389a4bc9a07126fd069147f10972760c0ec2a4fc686cb90853747b1661dab5078e61703452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6a96a27776d168017ee7d9e2&taste=0&supportDLTaste=0&mode=1&tr=manual&s=37b37338f49963bba013d16720c47738",
-        "region": "my",
-        "working_model_string": "CPH2735"
+        "size": "6786.35 MB",
+        "md5": "a372f5aaf6ed97f0c10c41374bb61f4b",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=2ab1a31278487741a7a52379d5808c96&p=f088224e01691388acbcc201446f8334122847962865c0ee76129e87c893d7331bb73149ae552bb51709452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b24ecc07d8131017f15d7e5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b8cd7bc9a376c774aeb06c582f140ec8",
+        "region": "my"
     },
     {
         "model": "OPPO A5",
@@ -751,12 +750,12 @@
     },
     {
         "model": "OPPO A5 4G",
-        "version": "CPH2727_16.0.5.1203(EX01)",
+        "version": "CPH2727_17.0.0.101(EX01)",
         "codename": "CPH2727",
         "rom_type": "OTA",
-        "size": "6563.12 MB",
-        "md5": "65b001edadb80a46dfd5d54fe8e5e246",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=fb39d9d82ec87fafb49dfdf32e05a14b&p=f088224e0062138aa7bcc2501534df65142f42c72a33c0e97e499d859fc48b3617b6314daf527be04308452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ae06b59350d39017fff25c4&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b6065a080083ed62cc3689ceb150e6f1",
+        "size": "6649.55 MB",
+        "md5": "7248fe0b1ff28d5801d1a6500c3cd29b",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=a07ba76d6b247a8b71603189d8ac0c66&p=f088224e016a1389acbc9a564a618763477915952e62c0b82e19c78698918a6246e13149af5729b4435a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b191d837d8131017f15ccff&taste=0&supportDLTaste=0&mode=1&tr=manual&s=10f9e7331283d75ceeeb7cdddacea566",
         "region": "apc"
     },
     {
@@ -1248,12 +1247,12 @@
     },
     {
         "model": "OPPO A58",
-        "version": "CPH2577_15.0.0.2000(EX01)",
+        "version": "CPH2577_15.0.0.2001(EX01)",
         "codename": "CPH2577",
         "rom_type": "OTA",
-        "size": "5003.18 MB",
-        "md5": "4aee071de71493a2aad6fd4b8380eb29",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-277a9459418371c4a00b13326fccaffb/component-ota/26/09/10/b38e59ed341c48f1ae88a03e68462ecc.zip",
+        "size": "5018.48 MB",
+        "md5": "7298681a61e9cbdbac161ad2414b02eb",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-102fd8226ff2899c57bedd6bcf24d3da/component-ota/26/11/18/87788bafa0c2421d8e08d5cc4afd599b.zip",
         "region": "br"
     },
     {
@@ -1318,12 +1317,12 @@
     },
     {
         "model": "OPPO A58",
-        "version": "CPH2577_15.0.0.2001(EX01)",
+        "version": "CPH2577_15.0.0.2200(EX01)",
         "codename": "CPH2577",
         "rom_type": "OTA",
-        "size": "5071.38 MB",
-        "md5": "e59bf688d1d4740d760bc889b773eb3a",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-c5cdaf35d0b905d6aaf28ba5a7165bc8/component-ota/26/11/18/13e69eccd4cb41539656dfd5a91ff607.zip",
+        "size": "5043.37 MB",
+        "md5": "afb46010b1d2768f9323e5439c80724e",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-6980d6bcf1b583d68a7e707afaef1a60/component-ota/26/12/04/d88148a19264433d92103e15f21518fe.zip",
         "region": "oca"
     },
     {
@@ -1684,12 +1683,12 @@
     },
     {
         "model": "OPPO A5x 4G",
-        "version": "CPH2725_16.0.5.1203(EX01)",
+        "version": "CPH2725_17.0.0.101(EX01)",
         "codename": "CPH2725",
         "rom_type": "OTA",
-        "size": "6452.19 MB",
-        "md5": "a93c97ad4318a7dabaa5a7453817ace9",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=78a2eed1ec9a0ab89d0003ab310cfafd&p=f088224e0062138aa7bcc6514532de63112e45c02a64c0e17e19c6879ec2823610b66d49fc542be24459452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ab3ab0176d168017ee7faa5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=32903adffce438f2c64773302e68d1bf",
+        "size": "6539.18 MB",
+        "md5": "caa99fbcce039f32e1ec35bc6602c928",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=630b119ed33c075553432e7047ea7d94&p=f088224e016a1389acbcc6574534d465437413917b3ec0ef79139ed2cd94d06047e3654bac0528b6100b452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b10c8d47d8131017f15c073&taste=0&supportDLTaste=0&mode=1&tr=manual&s=070eff95d8a1db6846055434075a0c13",
         "region": "sa"
     },
     {
@@ -2166,32 +2165,32 @@
     },
     {
         "model": "OPPO A78",
-        "version": "CPH2483_15.0.0.2000(EX01)",
+        "version": "CPH2483_15.0.0.2200(EX01)",
         "codename": "CPH2483",
         "rom_type": "OTA",
-        "size": "5147.89 MB",
-        "md5": "768256cade1996ed7ad33916a60ef1a6",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-e4455ad968ce06edbe73b7ade6952a96/component-ota/26/10/21/e43cdb344225423d80ce1477fae87315.zip",
+        "size": "5121.32 MB",
+        "md5": "7b01a12449c8ca035d64d34c3bc23e91",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-b03edca51b0d98f1398e662c619f4438/component-ota/26/12/03/043e4acac3cf4b518d6845b63a91ef9d.zip",
         "region": "vn"
     },
     {
         "model": "OPPO A78",
-        "version": "CPH2483_15.0.0.2000(EX01)",
+        "version": "CPH2483_15.0.0.2200(EX01)",
         "codename": "CPH2483",
         "rom_type": "OTA",
-        "size": "5147.89 MB",
-        "md5": "52ff2c9acb4b164a0278764d3f4b7862",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-cd709002269c65c52fde153895b76de5/component-ota/26/10/21/9e74c8371cb34fec80d0d4b3d8dc8fe3.zip",
+        "size": "5121.32 MB",
+        "md5": "d72e41267f051a552ac256ccf1fead82",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-85429d019e923f8f2bcc37620ade99dd/component-ota/26/12/03/c2f7d430e6074701b51330c86f13bcb5.zip",
         "region": "ph"
     },
     {
         "model": "OPPO A78",
-        "version": "CPH2483_15.0.0.2000(EX01)",
+        "version": "CPH2483_15.0.0.2200(EX01)",
         "codename": "CPH2483",
         "rom_type": "OTA",
-        "size": "5147.89 MB",
-        "md5": "5d39ce10a4b2fa2d405ddf630aa8c99c",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-15bc177886d57eb0fae60aedb8038e3a/component-ota/26/10/21/831341de72514fecbf927872e2599d4d.zip",
+        "size": "5121.32 MB",
+        "md5": "a68564880a4da211dac3004b66f0acb2",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-274d45360a4f32cc950a38cfe6b6d312/component-ota/26/12/03/b8badcc0391e49629c044d3a407b20d4.zip",
         "region": "sa"
     },
     {
@@ -2477,12 +2476,12 @@
     },
     {
         "model": "OPPO A98",
-        "version": "CPH2529_15.0.0.2000(EX01)",
+        "version": "CPH2529_15.0.0.2200(EX01)",
         "codename": "CPH2529",
         "rom_type": "OTA",
-        "size": "6347.21 MB",
-        "md5": "ceb19568a90c96fa19c22a5b25ed0869",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-f5994ab32b985792577d74a5431a2f93/component-ota/26/09/14/8a547a663f544a5f825d0402dd864eec.zip",
+        "size": "6338.6 MB",
+        "md5": "fc392dde84d7f633a60f30b5c2b73bad",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-35206a0ab9adea19994861a3176095fe/component-ota/26/12/01/4eb5c12290364be38f5c49a651097466.zip",
         "region": "apc"
     },
     {
@@ -2497,32 +2496,32 @@
     },
     {
         "model": "OPPO A98",
-        "version": "CPH2529_15.0.0.2000(EX01)",
+        "version": "CPH2529_15.0.0.2200(EX01)",
         "codename": "CPH2529",
         "rom_type": "OTA",
-        "size": "6345.57 MB",
-        "md5": "9d198f86f6e75a9032e4e43e5fefe9b6",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-0e5442fb70e9239bb228db760a82dcad/component-ota/26/09/14/8e693d0546f044328220ed234c10d2f3.zip",
+        "size": "6336.95 MB",
+        "md5": "ee44496df3cb565b3a52b977deb69f73",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-0d35b0cec13fa8489c510ff8858934c4/component-ota/26/12/01/ed98830319834dd7a1c650e3dae3dc5b.zip",
         "region": "kz"
     },
     {
         "model": "OPPO A98",
-        "version": "CPH2529_15.0.0.2000(EX01)",
+        "version": "CPH2529_15.0.0.2200(EX01)",
         "codename": "CPH2529",
         "rom_type": "OTA",
-        "size": "6448.13 MB",
-        "md5": "60d6ea2b7a02c6b809ef8c9f11fa1b7a",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-1a0f804406bb8096dd565e2faeb4e79a/component-ota/26/09/14/ae02645badac43c5a91460b983c7601a.zip",
+        "size": "6425.35 MB",
+        "md5": "5504872c66bf234b5bf7f6efe610e7be",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-99583c5bff8564a4496eba470b264d2f/component-ota/26/12/01/e488a1b21d2c411bbd99e600b2222022.zip",
         "region": "id"
     },
     {
         "model": "OPPO A98",
-        "version": "CPH2529_15.0.0.2000(EX01)",
+        "version": "CPH2529_15.0.0.2200(EX01)",
         "codename": "CPH2529",
         "rom_type": "OTA",
-        "size": "6349.6 MB",
-        "md5": "afb29a1162aa40defbda04b3d84008c0",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-652394a235cb6c27fa0110feabd4979e/component-ota/26/09/14/d105ae64aba04f89b1ba1918bbccfc57.zip",
+        "size": "6340.99 MB",
+        "md5": "760f479af43d38d5263a167ebb7f56de",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-b6f5389e8d4bd9790fcc72b573d76ffe/component-ota/26/12/01/d269f919b9544d5dbfeb6d64299288a8.zip",
         "region": "mea"
     },
     {
@@ -2537,22 +2536,22 @@
     },
     {
         "model": "OPPO A98",
-        "version": "CPH2529_15.0.0.2000(EX01)",
+        "version": "CPH2529_15.0.0.2200(EX01)",
         "codename": "CPH2529",
         "rom_type": "OTA",
-        "size": "6578.58 MB",
-        "md5": "2e0f25697122973e271d11d891e69579",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-79534c43486b109e879ab43b483b1cdd/component-ota/26/09/14/037034f943134a78a5195aed2605af65.zip",
+        "size": "6569.96 MB",
+        "md5": "41720abb0b06fb9a3d12f0b72b0e4548",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-1f8aec7f06f18a199506d3f4b6bd711c/component-ota/26/12/01/d436a91e8fb94ba28dc676d6ed5ba441.zip",
         "region": "my"
     },
     {
         "model": "OPPO A98",
-        "version": "CPH2529_15.0.0.2000(EX01)",
+        "version": "CPH2529_15.0.0.2200(EX01)",
         "codename": "CPH2529",
         "rom_type": "OTA",
-        "size": "6347.21 MB",
-        "md5": "afbe94423c7778758b81975cbb62942a",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-566ef818e500ec4f921e254e535601eb/component-ota/26/09/14/c340bebe151d49d79ffb9b7b62c2a5cf.zip",
+        "size": "6338.6 MB",
+        "md5": "6ad66c1aa05519f13ae2bc582408df52",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-54d6abc37b830f9d6d0264819385d595/component-ota/26/12/01/9241d4f3de40427bba297405a8b2fdf5.zip",
         "region": "ph"
     },
     {
@@ -2567,22 +2566,22 @@
     },
     {
         "model": "OPPO A98",
-        "version": "CPH2529_15.0.0.2000(EX01)",
+        "version": "CPH2529_15.0.0.2200(EX01)",
         "codename": "CPH2529",
         "rom_type": "OTA",
-        "size": "6395.17 MB",
-        "md5": "0dccff223859444d9ea1b37d1b0a8bae",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-51b5aef5cdd37619ab9d230863d4fea7/component-ota/26/09/14/3ce943bfe38a42fa9d8b8d906b3c4ac8.zip",
+        "size": "6386.55 MB",
+        "md5": "80174c570c5084859776164e7f31b64c",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-81e30850f4435bc1b5f38f2dbcb0698c/component-ota/26/12/01/0b5ad6c6bc6949d78c9f929b8d39ac51.zip",
         "region": "tw"
     },
     {
         "model": "OPPO A98",
-        "version": "CPH2529_15.0.0.2000(EX01)",
+        "version": "CPH2529_15.0.0.2200(EX01)",
         "codename": "CPH2529",
         "rom_type": "OTA",
-        "size": "6299.98 MB",
-        "md5": "aae4199b0b67eb16eb7e9ee76a9de1ac",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-261881c41578b7aaad34a09c0dd3b772/component-ota/26/09/14/7f9e0538a5114bf182db07a743c2b6f3.zip",
+        "size": "6291.37 MB",
+        "md5": "e6ac8f0b98b4bb31d069dd000177cf0c",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-70ed545a041c0264f375b27af0e517a8/component-ota/26/12/01/67415b0f7f9b4ec892595572c39b6d9f.zip",
         "region": "th"
     },
     {
@@ -2598,12 +2597,12 @@
     },
     {
         "model": "OPPO A98",
-        "version": "CPH2529_15.0.0.2000(EX01)",
+        "version": "CPH2529_15.0.0.2200(EX01)",
         "codename": "CPH2529",
         "rom_type": "OTA",
-        "size": "6347.21 MB",
-        "md5": "2dc811a7a1361f0aed8da88488995d28",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-ddeb1b0b700af977ede989232be6eb43/component-ota/26/09/14/338d5fe170ae436a93dc12329768b1f5.zip",
+        "size": "6338.6 MB",
+        "md5": "37485d8961400bb336d14569cafb0009",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-f73ce96ad9fc49f4080f8277db86440e/component-ota/26/12/01/2dc6a78adc404eff8389ae18908d7a8a.zip",
         "region": "vn"
     },
     {
@@ -2649,12 +2648,12 @@
     },
     {
         "model": "OPPO F23",
-        "version": "CPH2527_15.0.0.2000(EX01)",
+        "version": "CPH2527_15.0.0.2200(EX01)",
         "codename": "CPH2527",
         "rom_type": "OTA",
-        "size": "6320.56 MB",
-        "md5": "e8b7c45e7ac715ef2d1a234e1726f2fc",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-c18218065d9225c8422d3e26374f72e8/component-ota/26/09/14/2f45f516faaf44499119282ab486cb2e.zip",
+        "size": "6311.98 MB",
+        "md5": "4c95050ca455cbe07b4c2dfaf0003ddf",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-c04ce3fe83ed08676ebb9d71539904da/component-ota/26/12/01/2ccfdabfda564b109c3050678d00c8ae.zip",
         "region": "in"
     },
     {
@@ -2931,22 +2930,22 @@
     },
     {
         "model": "OPPO Find N2 Flip",
-        "version": "CPH2437_16.0.5.1302(EX01)",
+        "version": "CPH2437_16.0.5.1601(EX01)",
         "codename": "CPH2437",
         "rom_type": "OTA",
-        "size": "8911.5 MB",
-        "md5": "4d26b323723474c24b6e3d7d8731e237",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=1309aaf35287acad2e2765f70f47c5f7&p=f088224e016a1388adbc955641358369462d16922832c0bd7f1cc6899c94d76210e1321aff0128b2415f452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0542d0350d39017fff53e9&taste=0&supportDLTaste=0&mode=1&tr=manual&s=9cd40c1c7c59578de908b0280afd7b7d",
+        "size": "8883.64 MB",
+        "md5": "aee51cfd2ef587eaa583b538a0e2ff82",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=f078a77e018dabf02ae7ea086fdeabce&p=f088224e016a138ba4bc9b5045648430467c17927a30c0ec7a199d849897823f14e7611df85528e6100d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b233c3c7d8131017f15d5c2&taste=0&supportDLTaste=0&mode=1&tr=manual&s=93222c945bfca6911b0855c45844e1cc",
         "region": "my"
     },
     {
         "model": "OPPO Find N2 Flip",
-        "version": "CPH2437_16.0.5.1302(EX01)",
+        "version": "CPH2437_16.0.5.1601(EX01)",
         "codename": "CPH2437",
         "rom_type": "OTA",
-        "size": "8680.2 MB",
-        "md5": "99cb035acf5cae19148d92a6fc10f387",
-        "url": "https://component-ota-in.allawnos.com/downloadCheck?c=a625c2f8efe5e4fef87d00e4fc4be8e4&p=a50845bd664e8544cd6014456c4725d174dd4cae114444370474debaf598dc830a51a3c6929c85fced0e4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6afd6e007d8131017f15a906&taste=0&supportDLTaste=0&mode=1&tr=manual&s=62af53f6150e64d891cf3c5c31478ddf",
+        "size": "8652.34 MB",
+        "md5": "e053aba225326265ddd6ad44a85dc981",
+        "url": "https://component-ota-in.allawnos.com/downloadCheck?c=3cf768d61cdf4e45e0b56822c7238c27&p=a50845bd664e8547c46016413e4873d77adf1baf10104436522585baa2c6d8d4005ba4cf96c786f6e60e4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6b233c397d8131017f15d5c1&taste=0&supportDLTaste=0&mode=1&tr=manual&s=db5beb0c4e64dec3453527249b70cb89",
         "region": "in"
     },
     {
@@ -2962,12 +2961,12 @@
     },
     {
         "model": "OPPO Find N2 Flip",
-        "version": "CPH2437_16.0.5.1302(EX01)",
+        "version": "CPH2437_16.0.5.1601(EX01)",
         "codename": "CPH2437",
         "rom_type": "OTA",
-        "size": "8781.13 MB",
-        "md5": "8b487813852fbabb5eefbf4c6e445318",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=0bb06f0ee7c2c225a465abfbdd9a55af&p=f088224e016a1388adbcc2034135d3644e7e189c2a32c0bd291c9e8899c2d23017e4364df45d26e0410e452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0542cd350d39017fff53e8&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b65653569f97226a890736bda4ba8a2f",
+        "size": "8739.05 MB",
+        "md5": "ac10e49414f4cef38d9ee148b58eb1a1",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=e5f038409aea4982f0c49b51adca16a7&p=f088224e016a138ba4bcc0034665d230162a15917b64c0ba774c9e82ccc4856541b1674cfe5727e04259452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b233c38350d39017fff7670&taste=0&supportDLTaste=0&mode=1&tr=manual&s=98fa43b0285c53c93844b12b263930b9",
         "region": "id"
     },
     {
@@ -2982,32 +2981,32 @@
     },
     {
         "model": "OPPO Find N2 Flip",
-        "version": "CPH2437_16.0.5.1302(EX01)",
+        "version": "CPH2437_16.0.5.1601(EX01)",
         "codename": "CPH2437",
         "rom_type": "OTA",
-        "size": "8680.2 MB",
-        "md5": "0f3340cd898ca288fef9cf48b66ac71b",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=5a756fc46e0a61cd1f28fe4a1fcb6f55&p=f088224e016a1388adbc920442658030452919c72631c0bd771dc6d39ec38b6546e3671eff5729e5460d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6af18f3a350d39017fff3abd&taste=0&supportDLTaste=0&mode=1&tr=manual&s=afc0731831eb1f720c1958fc7816406e",
+        "size": "8652.34 MB",
+        "md5": "d30e233dacc2c46291e4efa3c3f03d55",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=238788998381d28367edbcab46fcbb1e&p=f088224e016a138ba4bc9b0c12658362457f45c22834c0ed2a139dd29896816717b7654cfd517fb1400d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0cd8457d8131017f15baa0&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cc08a74356509942132f180ba88f433d",
         "region": "ph"
     },
     {
         "model": "OPPO Find N2 Flip",
-        "version": "CPH2437_16.0.5.1302(EX01)",
+        "version": "CPH2437_16.0.5.1601(EX01)",
         "codename": "CPH2437",
         "rom_type": "OTA",
-        "size": "9323.27 MB",
-        "md5": "b7921bc58d41f09e6f4a3012fe83066c",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=45d4971fb0b15eb6cf723abb80253dc5&p=f088224e016a1388adbc975612668268122f13c52734c0e82c4fc783c5c1d76744e46744fc012ab51303452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6af18f3a350d39017fff3ab9&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0c14315f7d87aaeddc201139e8bd90e2",
+        "size": "9295.41 MB",
+        "md5": "02634a765039e2494b03e791e3ae7d9d",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=2a3240922af8af816d8660e729de2bb0&p=f088224e016a138ba4bc90564366df30402a10c62c3ec0ea77489e85c896d13f47e03619a8062ae71002452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0cd8437d8131017f15ba97&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8967f8d852740e14edaefc11de451a3c",
         "region": "sg"
     },
     {
         "model": "OPPO Find N2 Flip",
-        "version": "CPH2437_16.0.5.1302(EX01)",
+        "version": "CPH2437_16.0.5.1601(EX01)",
         "codename": "CPH2437",
         "rom_type": "OTA",
-        "size": "8680.2 MB",
-        "md5": "6c099a4295dd6547ac6cb1eb87ab1951",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=734347ffd6b278cdc101334f298f3f8a&p=f088224e016a1388adbc97064b348437152816c67a63c0ee7c18c6d1c5918b3e44e16d1af40628e0460a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0542d17d8131017f15b32c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=3795a901f2a6db0f5b3873d0151ae844",
+        "size": "8652.34 MB",
+        "md5": "97ec634346be68010fee1f353d232fbf",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=85838d7870a8b83f7ca9ec695df19bf5&p=f088224e016a138ba4bc9056126285344e7b43c62e36c0bb291fc7d6cfc681651bb6374bfe5578e6165a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b233c3d350d39017fff7671&taste=0&supportDLTaste=0&mode=1&tr=manual&s=6870078af70c6bc719f350aa0f356c3a",
         "region": "th"
     },
     {
@@ -3032,22 +3031,22 @@
     },
     {
         "model": "OPPO Find N2 Flip",
-        "version": "CPH2437_16.0.5.1302(EX01)",
+        "version": "CPH2437_16.0.5.1601(EX01)",
         "codename": "CPH2437",
         "rom_type": "OTA",
-        "size": "8680.2 MB",
-        "md5": "9609eb15ce28ef109a9248a20e935b77",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=4a5f7659021351d46fb915051a169857&p=f088224e016a1388adbc96514233d761402842c17d3ec0b87a4ec6889e95823512e33049ac5328e54502452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0542cb350d39017fff53e7&taste=0&supportDLTaste=0&mode=1&tr=manual&s=491f0f3763995b8f74147578aec6c834",
+        "size": "8652.34 MB",
+        "md5": "d87196ae6ef2f1ea2dc1788bfd337ddb",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=9b9a1d7fafb0e14860469c0c2302580a&p=f088224e016a138ba4bc91014367d534167b10c77c34c0bf794e9e809cc6d26313e26545ab562fe7130b452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b233c357d8131017f15d5c0&taste=0&supportDLTaste=0&mode=1&tr=manual&s=4ef819fe0aa9b2ea1a0462d524438658",
         "region": "vn"
     },
     {
         "model": "OPPO Find N2 Flip",
-        "version": "CPH2437_16.0.5.1302(EX01)",
+        "version": "CPH2437_16.0.5.1601(EX01)",
         "codename": "CPH2437",
         "rom_type": "OTA",
-        "size": "8749.12 MB",
-        "md5": "df6d634f86371fcdd411dcfd4a8f9a7e",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=3019bddce7e3d2a3904d63ccd4a8f3f3&p=f088224e016a1388adbcc5011233d430127544967835c0e8291f9e8598c3823241b36c1ff55078bd4559452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6af18f3a350d39017fff3abf&taste=0&supportDLTaste=0&mode=1&tr=manual&s=dc01f853ebb72ead9c94c4706201ca62",
+        "size": "8721.26 MB",
+        "md5": "3362bbcc4e42736b74fad8421e6f5d3a",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=2a970a8f46bf005af6b3f240440a6cb0&p=f088224e016a138ba4bcc0511234de67427919972837c0e12e499e80ca97d56040e46c4faf027de04d5a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0cd844350d39017fff5b66&taste=0&supportDLTaste=0&mode=1&tr=manual&s=529f12eb7e5e9dbdd4a5b3096e9dacda",
         "region": "tw"
     },
     {
@@ -3203,12 +3202,12 @@
     },
     {
         "model": "OPPO Find N5",
-        "version": "CPH2671_17.0.1.201(EX01)",
+        "version": "CPH2671_17.0.2.300(EX01)",
         "codename": "CPH2671",
         "rom_type": "OTA",
-        "size": "9357.66 MB",
-        "md5": "58491fd54188e47f7f02b81059ec8da7",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=c410358cb20c6d9e0f220c780662a0b8&p=f088224e016a1389a7bcc0031232de32132912912f3fc0bf784c9d84989f823144e26d4bfc522ce5430c452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b095ebc350d39017fff5a6d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ea32da9b2cf5d0383efcb98e940b6081",
+        "size": "9292.2 MB",
+        "md5": "0eaddb02dda389f5d803a1332ff441c2",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=14f76e17606287043ea076ccd6a60370&p=f088224e01691388adbc97564b608330167c44972932c0bd7849c6d2c896866316b66618ac072eb2110b452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b24e9d8350d39017fff78b2&taste=0&supportDLTaste=0&mode=1&tr=manual&s=4dedeff443cd17bc67777d25b9c627c0",
         "region": "id"
     },
     {
@@ -3814,12 +3813,12 @@
     },
     {
         "model": "OPPO Find X9 Pro",
-        "version": "CPH2791_16.0.10.500(EX01)",
+        "version": "CPH2791_17.0.1.201(EX01)",
         "codename": "CPH2791",
         "rom_type": "OTA",
-        "size": "8521.51 MB",
-        "md5": "0f4bc6cb78f6c0697e5309a7e60ef8ae",
-        "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=8803a9fe562a8acf4221c02ea73dbd6a&p=c25c9713dabda25e869e62a2386db81103f68849f0d873752a63d2aa529539d5463df9a361dbd56c6ba5181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac7457092ce7c01836a7cd2&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8bb7c05bb84f50d054e87a16ce303f91",
+        "size": "8896.68 MB",
+        "md5": "0fdb439076f2c7cde9aa9d6a11f2f0df",
+        "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=770f61dcfcf900eef16caed7fb22691d&p=c25c9713dbb5a25c8b9e35a63360ed4256abda1df6db73202866d2f7089634d31137aba23a8b843d63ab181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=10eab6008d5642cf42abd2aa41f847cb&id=6b2380477d8131017f15d60f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=591ebccff70379f93237dc3a9673f112",
         "region": "eu",
         "working_model_string": "CPH2791EEA"
     },
@@ -3836,12 +3835,12 @@
     },
     {
         "model": "OPPO Find X9 Pro",
-        "version": "CPH2791_16.0.10.600(EX01)",
+        "version": "CPH2791_17.0.1.201(EX01)",
         "codename": "CPH2791",
         "rom_type": "OTA",
-        "size": "8939.0 MB",
-        "md5": "24a702af6985836f7b58ea07312405c2",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=7c9ee83a66dc96617f72d23c8b817d04&p=f088224e00621389a2bcc7074632d265127d18c6783ec0ed2a13c680cdc4d63117b73245ac537fbd4659452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac9fc8376d168017ee80b3a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8b1eb3011d1889fc4aed385cfc224afd",
+        "size": "9279.66 MB",
+        "md5": "59b7d2e49d1d37cb958ec39e27f2b809",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=677b5aeb4a22e37b4cf6e2cbd7b69ad6&p=f088224e016b138aadbc910212338734447518c62733c0e17c1b9e84989e843f16b36d1ffb0227b6470a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b237e897d8131017f15d60d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=aeb8c940bef8ee3d409fb981e0cd0952",
         "region": "tw",
         "working_model_string": "CPH2791"
     },
@@ -4773,12 +4772,12 @@
     },
     {
         "model": "OPPO Reno10 Pro+",
-        "version": "CPH2521_16.0.5.1200(EX01)",
+        "version": "CPH2521_16.0.5.1601(EX01)",
         "codename": "CPH2521",
         "rom_type": "OTA",
-        "size": "8409.87 MB",
-        "md5": "130df0947cee4d0b54e4cb45fc8c619f",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=14589438f8f25d8f9d91bdd7f99d5719&p=f088224e00631389a7bcc25610348334152d17922937c0ee2948c6d39f9f8b6410b76449f8542fb1130d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6a9620e092ce7c01836a5015&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ef0d116f5e905a5e3bffb38ae2b3f638",
+        "size": "8328.17 MB",
+        "md5": "0c8dabd3a6026d2e3807186c5c8ab043",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=61075801e24f119c16edbcf8a2ce62c7&p=f088224e016a138aa2bc900345358067142e17952b37c0ec7b4e9e87ce92d03540e2671da95d2db4115f452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0812ff7d8131017f15b76d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=008704ee7d8ad5eb81eabb2f8e3d4710",
         "region": "mea"
     },
     {
@@ -4803,12 +4802,12 @@
     },
     {
         "model": "OPPO Reno10 Pro+",
-        "version": "CPH2521_16.0.5.1301(EX01)",
+        "version": "CPH2521_16.0.5.1601(EX01)",
         "codename": "CPH2521",
         "rom_type": "OTA",
-        "size": "8614.53 MB",
-        "md5": "a088b413454d37e2e00853cc2f069750",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=b964e348deeef8000ab8c93dd17a6f61&p=f088224e016b1389a0bc94574764d367412947937f30c0e82b1fc7d2cfc6823543e66445f85126e71308452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ae28fa97d8131017f158774&taste=0&supportDLTaste=0&mode=1&tr=manual&s=503234464440bbb936e4ace51c63ee54",
+        "size": "8557.09 MB",
+        "md5": "bea6ba8f01452a5c9660b248781908a1",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=69991c1135579b25df123860ceee9499&p=f088224e016a138aa2bc9500103182624e7f179c2630c0e87c18c6879c91873115ea361ea8562db21608452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b24e8b47d8131017f15d7da&taste=0&supportDLTaste=0&mode=1&tr=manual&s=193d5a950773a22a7cc1a534a7a9d350",
         "region": "my"
     },
     {
@@ -4823,12 +4822,12 @@
     },
     {
         "model": "OPPO Reno10 Pro+",
-        "version": "CPH2521_16.0.5.1301(EX01)",
+        "version": "CPH2521_16.0.5.1601(EX01)",
         "codename": "CPH2521",
         "rom_type": "OTA",
-        "size": "8383.24 MB",
-        "md5": "2855809be571c10aca1377431502fef5",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=0abb5eaf23ce7f106f2c05744d5e178d&p=f088224e016b1389a0bcc5564434d165112d40c07b62c0ed7b1c9dd1c491863f46e56d1dfe067ce64102452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6adf17b4350d39017fff23b1&taste=0&supportDLTaste=0&mode=1&tr=manual&s=66cce78f6ef75cfc9703e32c6cc4e29e",
+        "size": "8325.79 MB",
+        "md5": "b7425d585e35d50a1a2908d1ba75b321",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=47e73e20491ea495e80a9d68f0fc7366&p=f088224e016a138aa2bcc55041328769452843967d33c0b87948c7d59890d56546e56c4efb542de2410e452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0812fe350d39017fff583e&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a1eeb7608a6b90fdd9b34b71c56be474",
         "region": "sa"
     },
     {
@@ -4853,22 +4852,22 @@
     },
     {
         "model": "OPPO Reno10 Pro+",
-        "version": "CPH2521_16.0.5.1301(EX01)",
+        "version": "CPH2521_16.0.5.1601(EX01)",
         "codename": "CPH2521",
         "rom_type": "OTA",
-        "size": "8383.24 MB",
-        "md5": "b0aae2622f4b484bf4111a9a83df3453",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=26066b45bb3ec1c7964aac4e2c93e56c&p=f088224e016b1389a0bc9700426ed0604e7f179d7d37c0e976139e86cf93853547b7301ea9062db1160b452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ae28fa77d8131017f158771&taste=0&supportDLTaste=0&mode=1&tr=manual&s=9091a1528badefc79d835171035f0814",
+        "size": "8325.8 MB",
+        "md5": "fd8f178ce90b95cc55dceffc1225d4c2",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=ae55deb349be271d522fdb83c5b45d3c&p=f088224e016a138aa2bc970310668062132f17977a37c0bc7d1dc6d49ec3d16244e3634df45629b2465a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b24e8ae350d39017fff78ad&taste=0&supportDLTaste=0&mode=1&tr=manual&s=92ebaee39087256fb7ee2cf218edb734",
         "region": "th"
     },
     {
         "model": "OPPO Reno10 Pro+",
-        "version": "CPH2521_16.0.5.1301(EX01)",
+        "version": "CPH2521_16.0.5.1601(EX01)",
         "codename": "CPH2521",
         "rom_type": "OTA",
-        "size": "8383.24 MB",
-        "md5": "85023de791fc60be2f62e3841ac99495",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=9cccb6ed761e11bffc090747f5f0aa5f&p=f088224e016b1389a0bcc157176ed337457b18922b37c0e87a1dc782ce96d03647b16d1ef80078b4170e452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6adf17b3350d39017fff23af&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cfdeefa855a9b88f473d4d05161d4375",
+        "size": "8325.8 MB",
+        "md5": "fd6d40b22001c8f621baffb4a9331970",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=a8d8073af243d53e6680b2dff53dcd7a&p=f088224e016a138aa2bc91574436d465477518c07835c0e17f4c9dd3cfc1d53346e36244fe067bb0165e452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0812ff7d8131017f15b76c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=51f9b95e8eac375aec7a875dd6bed923",
         "region": "vn"
     },
     {
@@ -5283,12 +5282,12 @@
     },
     {
         "model": "OPPO Reno12",
-        "version": "CPH2625_16.0.5.1300(EX01)",
+        "version": "CPH2625_16.0.5.1310(EX01)",
         "codename": "CPH2625",
         "rom_type": "OTA",
-        "size": "8488.75 MB",
-        "md5": "3da469feb487ed06a9614d074e6e5f00",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=3e7f304f05644998216bda0f2d7fe393&p=f088224e0062138aa7bc9557156480644f7a13912664c0e929199ed39c96876415b6611df9002ab3130c452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad600ab7d8131017f157575&taste=0&supportDLTaste=0&mode=1&tr=manual&s=29384fb9e2c8e9a455693c99a12f8dcb",
+        "size": "8405.36 MB",
+        "md5": "999fa28eee02090d41dc839eb937329f",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=b5db3cc61c483d4f65bca27466de3d55&p=f088224e016a1389a2bcc0544161d037402811c0783ec0e8294e9e83cf92856546e73045fa5c7bb24208452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b113e75350d39017fff6222&taste=0&supportDLTaste=0&mode=1&tr=manual&s=56a1876a93db6e2cc7d2d84388a4fcc0",
         "region": "id"
     },
     {
@@ -6252,12 +6251,12 @@
     },
     {
         "model": "OPPO Reno13 Pro",
-        "version": "CPH2697_16.0.5.1300(EX01)",
+        "version": "CPH2697_16.0.5.1301(EX01)",
         "codename": "CPH2697",
         "rom_type": "OTA",
-        "size": "8303.75 MB",
-        "md5": "26ba207cb41d4b2cfb8b816a7c74d163",
-        "url": "https://component-ota-in.allawnos.com/downloadCheck?c=5de5751921558d7c2dabfea98279973e&p=a50845bd664f8545c76046126a1c27d77b8e1dfc464f4430057085e9f293d9d40b0df090959c87adec0a4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6ae1c1fb350d39017fff2787&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ebb0a8a13854cc81e18beea7621dcc13",
+        "size": "8216.23 MB",
+        "md5": "715cb4e898d7c0b60f38461e340679eb",
+        "url": "https://component-ota-in.allawnos.com/downloadCheck?c=88beda6db78a97f773dc2b6cf158e01f&p=a50845bd664e8545c2601e406f4920d47dd91afa45414466557385b9a097dd840e59a093969cd6acb5094b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0e16aa7d8131017f15bc2d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=19697c80d7998b58b1a9c38696307eb5",
         "region": "in"
     },
     {
@@ -6629,12 +6628,12 @@
     },
     {
         "model": "OPPO Reno14 F",
-        "version": "CPH2743_16.0.5.1300(EX01)",
+        "version": "CPH2743_16.0.5.1302(EX01)",
         "codename": "CPH2743",
         "rom_type": "OTA",
-        "size": "7177.8 MB",
-        "md5": "c811278a92903aa07f20baa9ec43a8f8",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=9a6e9d558cc8b283477cb89fda0a7764&p=f088224e00621389a5bc95034b32d769127f40902b67c0ee7a139d819990d03614b43018f8507cb6460e452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad7513e7d8131017f1577b5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7671fff30a3b9c1d3b9fabee5cf7020b",
+        "size": "7144.92 MB",
+        "md5": "4586fb9d14216f152459a26f6752b6bc",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=8ea437785e217470c676d8d8bef56b9b&p=f088224e016a1388a0bc95544165d435137819c67831c0e87d4fc6d1c9c2d76344b4354cfe027ab04d0b452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b167486350d39017fff6830&taste=0&supportDLTaste=0&mode=1&tr=manual&s=efb68b868ea0d349e5b77cedbd138acb",
         "region": "th",
         "working_model_string": "CPH2743"
     },
@@ -6915,12 +6914,12 @@
     },
     {
         "model": "OPPO Reno15 F",
-        "version": "CPH2801_16.0.5.1300(EX01)",
+        "version": "CPH2801_17.0.0.102(EX01)",
         "codename": "CPH2801",
         "rom_type": "OTA",
-        "size": "7239.67 MB",
-        "md5": "47859a2441feedabd63f430ed198fa9b",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=c21c98882ceb58a7d759ee801d782c01&p=f088224e0062138aacbc930d1266de64427912972c60c0ea2a4ec7879b97803612b3654bfe5627bc4d5a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad8a270350d39017fff1b08&taste=0&supportDLTaste=0&mode=1&tr=manual&s=bf09d6c393c99bfd6a03f8e5b854acf1",
+        "size": "7439.23 MB",
+        "md5": "a04505cb023ae036de45e2ec5b349c2c",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=30b18f9d41dcc3fa3d19ac24c7092bb9&p=f088224e01691388a2bc950411658335447919c07f67c0eb7812c788ccc6d6621be6624dab5726e11159452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b157ece350d39017fff6770&taste=0&supportDLTaste=0&mode=1&tr=manual&s=45a82585b900c8b1f0622791aa42e95c",
         "region": "apc",
         "working_model_string": "CPH2801"
     },
@@ -6937,12 +6936,12 @@
     },
     {
         "model": "OPPO Reno15 F",
-        "version": "CPH2801_16.0.5.1300(EX01)",
+        "version": "CPH2801_17.0.0.102(EX01)",
         "codename": "CPH2801",
         "rom_type": "OTA",
-        "size": "7239.67 MB",
-        "md5": "593bc5d967ee314cd5f028200065ca32",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=b76ba2d34c61446ffaaf622df83a274c&p=f088224e0062138aacbc900d4b33d564427d479c2664c0ef761d9e879c9ed53141b1641df5537ce14002452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6adb31087d8131017f157fe1&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8161cc3b73ba1db6e86be987768bd185",
+        "size": "7439.23 MB",
+        "md5": "d49534b839c08ada2f83cb4ac2fbd8f2",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=4c3f8c3197b279ec80e205c29bac2eff&p=f088224e01691388a2bc97074434d3654e2843c12d3fc0ba7f1c9ed59f938b6047b76d1ef55d7fe5465d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b157ecd7d8131017f15c6cd&taste=0&supportDLTaste=0&mode=1&tr=manual&s=30183839159516ff65efd680562cf2ba",
         "region": "eg",
         "working_model_string": "CPH2801"
     },
@@ -6981,23 +6980,23 @@
     },
     {
         "model": "OPPO Reno15 F",
-        "version": "CPH2801_16.0.5.1300(EX01)",
+        "version": "CPH2801_17.0.0.102(EX01)",
         "codename": "CPH2801",
         "rom_type": "OTA",
-        "size": "7239.67 MB",
-        "md5": "323ef35848eab4d0e109083c0426cb36",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=a74c69d4c57718c333133dd72a172234&p=f088224e0062138aacbcc551426682614e7c44957a32c0ba2b1ec781cd91d13310b4361ff45c28b24d09452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad8a26f350d39017fff1b06&taste=0&supportDLTaste=0&mode=1&tr=manual&s=c46ccc9f880fc545bbd19fdc46c6bff0",
+        "size": "7439.23 MB",
+        "md5": "274eef22ca8d65b8ad373d6f2f3bb078",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=5bdb241b20c8e47c8a0cf47ce888977d&p=f088224e01691388a2bcc6021265de33437b15927d35c0e8764f9dd29c94d63243b3624aae0526b2165a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b157ece350d39017fff676e&taste=0&supportDLTaste=0&mode=1&tr=manual&s=c047a3ef19da2d4d6efea682b64dbddf",
         "region": "ph",
         "working_model_string": "CPH2801"
     },
     {
         "model": "OPPO Reno15 F",
-        "version": "CPH2801_16.0.5.1300(EX01)",
+        "version": "CPH2801_17.0.0.102(EX01)",
         "codename": "CPH2801",
         "rom_type": "OTA",
-        "size": "7239.67 MB",
-        "md5": "5e6588ac0035b05a98a8060644384f98",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=e5e2751c1bfe55d2d6ff63f5161759a7&p=f088224e0062138aacbc9605416fd468432f439c2c32c0bc2a19c685cc94866716b7601dae532ae6435a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad8a26e7d8131017f1579f9&taste=0&supportDLTaste=0&mode=1&tr=manual&s=36830bcf9baa6a0df367e992dbf2fca3",
+        "size": "7439.23 MB",
+        "md5": "c26a8edde5d121a6ce49889d6e3edf98",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=6ddbf249e6f64ac1ae65b35dfb13d274&p=f088224e01691388a2bc920c11338735472d14922e35c0ea7a4e9e839e9e833313e0364aac057fb4110c452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b157ecb7d8131017f15c6c3&taste=0&supportDLTaste=0&mode=1&tr=manual&s=233d0de57cbb292d606ebed7d591c3a4",
         "region": "lk",
         "working_model_string": "CPH2801"
     },
@@ -7357,22 +7356,22 @@
     },
     {
         "model": "OPPO Reno8",
-        "version": "CPH2359_14.0.0.3101(EX01)",
+        "version": "CPH2359_14.0.0.3201(EX01)",
         "codename": "CPH2359",
         "rom_type": "OTA",
-        "size": "6285.75 MB",
-        "md5": "00c4769c9220e0525ee92074c295d25c",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-211d31a6dc70139e3c9917781fbe1d24/component-ota/26/09/07/029b774dcb5a4ba6bc6df6b2157f10bd.zip",
+        "size": "6292.87 MB",
+        "md5": "4634464a6e0e1f1d978f162b9250a665",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-82b5b074a5a489f722164f3b5ed9551a/component-ota/26/11/23/d915c1c39fd242219286633b8561b459.zip",
         "region": "in"
     },
     {
         "model": "OPPO Reno8",
-        "version": "CPH2359_14.0.0.3101(EX01)",
+        "version": "CPH2359_14.0.0.3201(EX01)",
         "codename": "CPH2359",
         "rom_type": "OTA",
-        "size": "6175.47 MB",
-        "md5": "bc34724d763375cf7c5217a9a975e000",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-442c86ac16bfeba6da43ab66a9308d00/component-ota/26/09/07/107f22fa4a4d4d699ed4c01bd9ba9a91.zip",
+        "size": "6177.36 MB",
+        "md5": "97577a8591289be4c5b8bdb25ec9d7a0",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-63486b13fed21fd4d49d378d078a1ec2/component-ota/26/11/23/713ff3cb53994373bff6cc2a02f17317.zip",
         "region": "mea"
     },
     {
@@ -7407,12 +7406,12 @@
     },
     {
         "model": "OPPO Reno8",
-        "version": "CPH2359_14.0.0.3101(EX01)",
+        "version": "CPH2359_14.0.0.3201(EX01)",
         "codename": "CPH2359",
         "rom_type": "OTA",
-        "size": "6212.13 MB",
-        "md5": "f7b2dee746d3cf578faf8aa3115964eb",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-46b021cb8d5db155a3e2ec8b458f7b20/component-ota/26/09/07/25695a5360954d93b5aeb1ccb47f68ca.zip",
+        "size": "6218.37 MB",
+        "md5": "f6e5f83beed9b1ef3b97d57d23e6f9eb",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-fd868295949dd6d634c3265fa3bc7413/component-ota/26/11/23/511c82339e2742b19ffaaef87ffc5fe9.zip",
         "region": "tw"
     },
     {
@@ -7517,12 +7516,12 @@
     },
     {
         "model": "OPPO Reno8 T",
-        "version": "CPH2505_15.0.0.2000(EX01)",
+        "version": "CPH2505_15.0.0.2200(EX01)",
         "codename": "CPH2505",
         "rom_type": "OTA",
-        "size": "6348.17 MB",
-        "md5": "bb6ab7f67c24eb89aec2ac1826f8de4b",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-cfa86e849d2186241f1c9263df8d3b74/component-ota/26/09/15/0e61b0f48a1148398a822e2094e5965f.zip",
+        "size": "6323.62 MB",
+        "md5": "f54e0f4e52fed913c0ace278bcb926de",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-ae80ab1e507455251d83c85e87bce090/component-ota/26/11/25/7aee9e450d244ea39e8dcc323b6307b1.zip",
         "region": "in"
     },
     {
@@ -7994,12 +7993,12 @@
     },
     {
         "model": "OnePlus Nord 3",
-        "version": "CPH2491_16.0.5.1301(EX01)",
+        "version": "CPH2491_16.0.5.1303(EX01)",
         "codename": "CPH2491",
         "rom_type": "OTA",
-        "size": "7813.15 MB",
-        "md5": "1f3367cee224aaf218c004f3a4f96195",
-        "url": "https://component-ota-in.allawnos.com/downloadCheck?c=57ed917f617c42e7193518f45d2bdd14&p=a50845bd67468546cc601646684876d175df11ae10144431537adeeaa7c3dcd35f0ca4c1c6c881abe6074b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad9f72e7d8131017f157c5e&taste=0&supportDLTaste=0&mode=1&tr=manual&s=fd65346be6439368249673a3c62516f9",
+        "size": "7790.58 MB",
+        "md5": "203e5ecf7b115472931ffe3894bb1858",
+        "url": "https://component-ota-in.allawnos.com/downloadCheck?c=54493e70d2860d189dc74e88f151f1a5&p=a50845bd664e8546c0601714694a7dd17f8e1cf5464744675073dde4f19189d15c59a0c3c0c6d4fbe0074b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1665c37d8131017f15c787&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ea432c0e5e99781e6fcf1a809929fda0",
         "region": "in"
     },
     {
@@ -8149,12 +8148,12 @@
     },
     {
         "model": "OnePlus Nord CE 3 Lite",
-        "version": "CPH2467_15.0.0.2000(EX01)",
+        "version": "CPH2467_15.0.0.2200(EX01)",
         "codename": "CPH2467",
         "rom_type": "OTA",
-        "size": "6087.12 MB",
-        "md5": "51a6e665d1533fffc8c28e551fb8191d",
-        "url": "https://gauss-componentotamanual.allawnofs.com/remove-6cad4a24c3689d0458820d83e8c479fb/component-ota/26/09/18/8d092100311b45c1a40353086a488f35.zip",
+        "size": "6074.99 MB",
+        "md5": "343539bbbb434b0b6edbd745b2690529",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-2486cf9d1e8114ac5d9e11cdb6fc6b99/component-ota/26/12/03/20c3d3c8d3344f8fb9ba7131de6851e5.zip",
         "region": "in"
     },
     {
@@ -9601,12 +9600,12 @@
     },
     {
         "model": "realme 14",
-        "version": "RMX5070_16.0.5.1300(EX01)",
+        "version": "RMX5070_16.0.5.1310(EX01)",
         "codename": "RMX5070",
         "rom_type": "OTA",
-        "size": "8195.77 MB",
-        "md5": "c7ae59e4ae155ea9a7b0d154708698f4",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=0802987abd3380543c6091a4ee782a98&p=f088224e00621389a6bc9a5616628069477e16922f63c0bc784f9d88cbc4826341e5664ef55428e64d0a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac844ea92ce7c01836a7e21&taste=0&supportDLTaste=0&mode=1&tr=manual&s=91cbd2ff3c5f9dfd39111adb1abdc878",
+        "size": "8079.01 MB",
+        "md5": "0758dfb915328d7f28e2eff753144f97",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=2aa7d22b533c31e6e64e87f6d19c53bb&p=f088224e016a1389a4bc9304403684694e7912927a63c0b82a4cc785c9c1d23e11eb3049ae072ce0110f452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b16113b7d8131017f15c707&taste=0&supportDLTaste=0&mode=1&tr=manual&s=dde74e27c683f221888536e549c572d9",
         "region": "latam"
     },
     {
@@ -10205,12 +10204,12 @@
     },
     {
         "model": "realme 14T",
-        "version": "RMX5078_16.0.5.1300(EX01)",
+        "version": "RMX5078_16.0.5.1310(EX01)",
         "codename": "RMX5078",
         "rom_type": "OTA",
-        "size": "6919.15 MB",
-        "md5": "04af776584ad7ffb3b8448ef7b82e220",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=2a886db116fcc7bef8c1bb6f92130d6b&p=f088224e00621389a6bc95541067d569112815917b37c0bd2912c6d2cbc284631ab36d4af45c7be61109452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac8b50d92ce7c01836a7f57&taste=0&supportDLTaste=0&mode=1&tr=manual&s=2328bbb47856eca0b13a697703bca3ae",
+        "size": "6847.78 MB",
+        "md5": "7137e2bd1a0262b1fc752004e90cab20",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=eb889d8041e0ec655bbd2afbe2a480e7&p=f088224e016a1388adbc91514331d768147b13c6273fc0ee7f4cc682ca97d53e46b4601afa072cb6160d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b161879350d39017fff67b8&taste=0&supportDLTaste=0&mode=1&tr=manual&s=bcb91fcfb1fa24d2396fef1e5e515156",
         "region": "vn"
     },
     {
@@ -12117,12 +12116,12 @@
     },
     {
         "model": "realme GT 7 Pro",
-        "version": "RMX5011_16.0.10.500(EX01)",
+        "version": "RMX5011_17.0.1.200(EX01)",
         "codename": "RMX5011",
         "rom_type": "OTA",
-        "size": "9176.2 MB",
-        "md5": "2fb346479085f1cd939112453ca04860",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=c56c61f7060352b4e62326211a7263fc&p=f088224e0063138aa4bc9a034a608034167816962b62c0b876189e85cfc6d13744e6664dff552cb44358452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ab0ff4876d168017ee7f60f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=06a9bdfe9aafe7f43364dff609dda017",
+        "size": "9160.37 MB",
+        "md5": "ed58a4d48ba217a992375c7f2c8285c9",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=49b8385ea57c376f3d95059563a349b2&p=f088224e016a1389a4bcc5004661d764132d40c62a34c0b8771b9d89c8c6d13411b4311dae5c2fb4130d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b128eea7d8131017f15c4fb&taste=0&supportDLTaste=0&mode=1&tr=manual&s=18a405bdd1cf130e96a61150eeb24ef7",
         "region": "tw"
     },
     {
@@ -12944,12 +12943,12 @@
     },
     {
         "model": "realme P1 Speed",
-        "version": "RMX5004_16.0.5.1310(EX01)",
+        "version": "RMX5004_16.0.5.1600(EX01)",
         "codename": "RMX5004",
         "rom_type": "OTA",
-        "size": "8234.71 MB",
-        "md5": "8c96d0b5208a695e4f3c9fbc77951dc7",
-        "url": "https://component-ota-in.allawnos.com/downloadCheck?c=84d4b1be7aa6a0cbd018661b99bf7daa&p=a50845bd664e8544cd601f443a4f77d52f8d11ab411444370476ddb8f5988a800e0ffe9592c783fbe70b4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6b094e787d8131017f15b961&taste=0&supportDLTaste=0&mode=1&tr=manual&s=4591396b96d998de62afda4859f4f7da",
+        "size": "8203.96 MB",
+        "md5": "3317d4cb018f11cc8884962eaf485172",
+        "url": "https://component-ota-in.allawnos.com/downloadCheck?c=a7f5f75a3d3c1048a81958e16989bea0&p=a50845bd664e8546c16043423d1b7dd929d811ae164644375873ddbdf1958ed4015cf192ca9a87afe55d4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6b2390be350d39017fff7723&taste=0&supportDLTaste=0&mode=1&tr=manual&s=eb97d929efbbe79a5f68cc584aaabc36",
         "region": "in"
     },
     {
@@ -13365,12 +13364,12 @@
     },
     {
         "model": "OPPO Reno10",
-        "version": "PHW110_15.0.0.2002(CN01)",
+        "version": "PHW110_15.0.0.2201(CN01)",
         "codename": "PHW110",
         "rom_type": "OTA",
-        "size": "7062.02 MB",
-        "md5": "2da7f599e27483c78d3baaf1b3ca8e26",
-        "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-ebeb2ddd8b455bba3dbd89f322dc568f/component-ota/26/09/14/7edbcbb0bf25436bbcc2c89988c9d62a.zip",
+        "size": "7066.99 MB",
+        "md5": "8938c3e566b448c9c59482724b71c25d",
+        "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-1b77719cf3dfe17c51fd42f5020ffbc0/component-ota/26/11/24/67cd918a9dac4e7da5a45117036eca5f.zip",
         "region": "cn"
     },
     {
@@ -14261,12 +14260,12 @@
     },
     {
         "model": "OPPO Reno15 F",
-        "version": "CPH2801_16.0.5.1300(EX01)",
+        "version": "CPH2801_17.0.0.102(EX01)",
         "codename": "CPH2801",
         "rom_type": "OTA",
-        "size": "7470.97 MB",
-        "md5": "07e9553431d8686d55ab6fa679f67760",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=d3d906d06b1f386492de8a030c880ac3&p=f088224e0062138aacbc935342638064162d17957833c0e17a4f9dd29891d63315e0374dac0626b74c08452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad8a26d350d39017fff1b05&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b58b3e07f392f9361b66bb67f6518eeb",
+        "size": "7632.72 MB",
+        "md5": "59b56f591afbe5b55b326d9ecc87ec5d",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=2c9e29aa65277925ede5f70b5a9828b3&p=f088224e01691388a2bc92514b63d261122a15942d31c0bd291a9e80cbc187371ab63044a90726bc1302452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b157ecc350d39017fff6768&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ce8a8020742566856441e86c488b61d1",
         "region": "my",
         "working_model_string": "CPH2801"
     },
@@ -15087,12 +15086,12 @@
     },
     {
         "model": "realme 13+",
-        "version": "RMX5000_16.0.5.1310(EX01)",
+        "version": "RMX5000_16.0.5.1600(EX01)",
         "codename": "RMX5000",
         "rom_type": "OTA",
-        "size": "8423.29 MB",
-        "md5": "f835b6a5267c878d61c6161f916a49c8",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=02ac119785548782375c8d76f6f0feb5&p=f088224e016a1388adbcc005106f8534167f11977f62c0b8774bc684cd93873017b66548fd562bb34c5d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0d493e7d8131017f15bb8a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cc234c3e632d85f3503317b77e2c7afb",
+        "size": "8377.26 MB",
+        "md5": "1d3d80d87efa770424d1ea71de0c4b20",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=63ff1dd904794dec77a8c8d4f29d2777&p=f088224e016a138aa1bc940016648733432e18902c33c0e17f1f9e84cec1d13215b73748fd5d2ae1160d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b24f46e7d8131017f15d7fc&taste=0&supportDLTaste=0&mode=1&tr=manual&s=db3fed268f4dae0a5100639d163877ef",
         "region": "id"
     },
     {
@@ -15128,12 +15127,12 @@
     },
     {
         "model": "realme 13+",
-        "version": "RMX5000_16.0.5.1310(EX01)",
+        "version": "RMX5000_16.0.5.1600(EX01)",
         "codename": "RMX5000",
         "rom_type": "OTA",
-        "size": "8322.36 MB",
-        "md5": "a9ad7eba78fb694774ad9a8619ff23c5",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=347a5ff182b00b2e83490281e7c333df&p=f088224e016a1388adbcc2544b328463472943c52d63c0e97748c6d49994d06043b1634bf5547fe5145d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0d493d7d8131017f15bb89&taste=0&supportDLTaste=0&mode=1&tr=manual&s=603291a79e0dee4b0806d234385fc7b7",
+        "size": "8290.55 MB",
+        "md5": "6b808f15af9f1450d3b3863a8103eb6c",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=1020cdf8e1dba534b186fde6a29073bd&p=f088224e016a138aa1bc920c436edf304428409d2964c0bc291b9e88cb9e803f1bb1621eac512de7425d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b24f46d7d8131017f15d7fb&taste=0&supportDLTaste=0&mode=1&tr=manual&s=317f3653fa8f4c1822bbd13e84ad58d5",
         "region": "lk"
     },
     {
@@ -15148,42 +15147,42 @@
     },
     {
         "model": "realme 13+",
-        "version": "RMX5000_16.0.5.1310(EX01)",
+        "version": "RMX5000_16.0.5.1600(EX01)",
         "codename": "RMX5000",
         "rom_type": "OTA",
-        "size": "8322.36 MB",
-        "md5": "22799f04f5243412e407bad07ec94157",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=9e32158b76f558376c89234b5af989ec&p=f088224e016a1388adbc91034a62df62412947927f34c0ef2a12c6d1c49685631bb76c18ae547be7175a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0d49427d8131017f15bb8c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=64edc37e6544e0fe4e0a92985b86267e",
+        "size": "8290.55 MB",
+        "md5": "1d48e74e627bd0260b90348e17e3345f",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=f7cb2c9db8373cbb114b88f0a6f70b6d&p=f088224e016a138aa1bc950c4560d4684e2e47c7783fc0ed2c4ec683c89e816010e46d49ac062ebd1359452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b24f4727d8131017f15d7ff&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8756dcc828d6ea8df25cc755070be63e",
         "region": "ph"
     },
     {
         "model": "realme 13+",
-        "version": "RMX5000_16.0.5.1310(EX01)",
+        "version": "RMX5000_16.0.5.1600(EX01)",
         "codename": "RMX5000",
         "rom_type": "OTA",
-        "size": "8553.66 MB",
-        "md5": "e5e8f3fd28aa26c1b089db862e9ca4ed",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=77e0072d84ae73e303793dc2facfae14&p=f088224e016a1388adbc9a04126fd233472819942b32c0ec764b9e889c91806746e06c18ab502ab1470c452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0d49417d8131017f15bb8b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e36bf7fdad3be71d6c053ed6fad6c994",
+        "size": "8521.85 MB",
+        "md5": "75c0dbd6b2ad3e371cf9ad2d098fa012",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=ab79bedb000d265044958d4b99d14dc2&p=f088224e016a138aa1bcc7004334d060442e11c27d35c0e07d1d9dd39995846740e33648ae567fe61303452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b24f4707d8131017f15d7fe&taste=0&supportDLTaste=0&mode=1&tr=manual&s=fe8fef6977016138f18e2d320789d466",
         "region": "my"
     },
     {
         "model": "realme 13+",
-        "version": "RMX5000_16.0.5.1300(EX01)",
+        "version": "RMX5000_16.0.5.1310(EX01)",
         "codename": "RMX5000",
         "rom_type": "OTA",
-        "size": "8260.94 MB",
-        "md5": "10ff33f59517913270cd51d9bc067bc8",
-        "url": "https://component-ota-in.allawnos.com/downloadCheck?c=74fdf391ceacb43b1711af92d1fe1eb8&p=a50845bd664f8544cd6044403f4a20832fdc1afe454f4436557185effcc68ad40a50a093979ed4ade25e4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6ae47065350d39017fff2b45&taste=0&supportDLTaste=0&mode=1&tr=manual&s=fc15381fc19fe652bc94586b6b2a7cc1",
+        "size": "8220.44 MB",
+        "md5": "8560e057e86cbf4e1bf7d15bfed6e6b5",
+        "url": "https://component-ota-in.allawnos.com/downloadCheck?c=5be776458325c0cc40898b16b6a8bbb4&p=a50845bd664e8544cd6011456c4c71d67b8a4afe464144315520debff698d9d1005fa0c5c19e84fcec0c4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0d493a7d8131017f15bb87&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a256bfe47724e7d42207467c8ec3d22a",
         "region": "in"
     },
     {
         "model": "realme 13+",
-        "version": "RMX5000_16.0.5.1310(EX01)",
+        "version": "RMX5000_16.0.5.1600(EX01)",
         "codename": "RMX5000",
         "rom_type": "OTA",
-        "size": "8322.36 MB",
-        "md5": "81e0aef2d41ee81567935da5a43956d2",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=905326235faf12a01381b002e13c6cbd&p=f088224e016a1388adbcc7504033df604628129c293fc0bf7c1e9dd29f94826415b1634dab5c7ce04358452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0d493b7d8131017f15bb88&taste=0&supportDLTaste=0&mode=1&tr=manual&s=3de6a48a9b32a0200c3cc915bf3f47e9",
+        "size": "8290.55 MB",
+        "md5": "f7eb2fa266a19557517b17b6173d74ef",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=f6fc8502c3575b6529b6f4ac03ce8482&p=f088224e016a138aa1bc9103426ed537157543977c31c0ea2b1fc7d1cc91863317e36c4dfe0029e14009452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b24f46a7d8131017f15d7fa&taste=0&supportDLTaste=0&mode=1&tr=manual&s=96e26eac6157f8fbf30a66c5483f0bcd",
         "region": "th"
     },
     {
@@ -16277,14 +16276,13 @@
     },
     {
         "model": "OPPO A6s 4G",
-        "version": "CPH2815_16.0.5.1202(EX01)",
+        "version": "CPH2815_17.0.0.101(EX01)",
         "codename": "CPH2815",
         "rom_type": "OTA",
-        "size": "6364.9 MB",
-        "md5": "cd1153dc20b882b4f7ed134b16773fc8",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=2f11175a78acb14c20b3c0b9baf92fdf&p=f088224e0062138aa6bc9303156ed661452d449c2936c0bd2d1a9e80cbc5856317e4364ff4067ab4160f452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad5d97d7d8131017f15753a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=3f389b29ef9cebb01b6034bb8b33e045",
-        "region": "lk",
-        "working_model_string": "CPH2815"
+        "size": "6418.42 MB",
+        "md5": "146b7bc0bd4090cf0bde47d8c84da296",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=4e485193d8885b959b72929ea1b008b6&p=f088224e016a1389acbcc6041066d435457415c57c62c0bc7c1f9ed19e9e8a351ae0621dfb0726e24658452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b191bbc7d8131017f15ccea&taste=0&supportDLTaste=0&mode=1&tr=manual&s=82ff47de8290c49dbb09e13a0ac13efb",
+        "region": "lk"
     },
     {
         "model": "OPPO A6 4G",
@@ -16995,12 +16993,12 @@
     },
     {
         "model": "OnePlus 16",
-        "version": "PYB110_17.0.1.201(CN01)",
+        "version": "PYB110_17.0.2.301(CN01)",
         "codename": "PYB110",
         "rom_type": "OTA",
-        "size": "9715.66 MB",
-        "md5": "6aaf2ba845841892d2e447171630918b",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=7378cc6ba5bedd7735b111ec9f36e756&p=a6c78fdd3655888938cedbfb409c67329722f4e41b6454ffd6ef5bbc942d58c1e3b662dde67d6174bf68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6aed43267d8131017f159681&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b9e04f94fac1e3fefb991aa5083886ee",
+        "size": "9713.89 MB",
+        "md5": "3144191e9be47421397335bc010ddcfb",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=bbb8b4e53d45969ff8c801950e25f581&p=a6c78fdd365488883fcedbaf449834379524f9e84b3254f386b903e9942c03c1e2bc31dce17a6223b933d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b24cd3d7d8131017f15d7a0&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8b4dc14d3a3277dd71adec35ee26cfe4",
         "region": "cn",
         "working_model_string": "PYB110"
     },
@@ -17160,12 +17158,12 @@
     },
     {
         "model": "OPPO Find X10 Pro Max",
-        "version": "CPH2913_17.0.1.201(EX01)",
+        "version": "CPH2913_17.0.2.301(EX01)",
         "codename": "CPH2913",
         "rom_type": "OTA",
-        "size": "10694.89 MB",
-        "md5": "0dc86c2be26cd0ee64bb462d7eb6bf57",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=66f761a7adadaa270132c3d276b51fd0&p=f088224e016a1388a7bc91041035de65407916c12c67c0bf2a189d84cd90843647e1374eff522db11458452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6afd1cdf7d8131017f15a7ce&taste=0&supportDLTaste=0&mode=1&tr=manual&s=eb992b0ddf0cda1aa23d6ce71d34c930",
+        "size": "10576.55 MB",
+        "md5": "a5620028fffd18476f74e32d6af97bba",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=25a7b388b9f33c1680dfbdbea25af300&p=f088224e01691388a5bc940412658064142f42912a33c0e92d18c7d5cfc28b3246b3371eab507cb54c0a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b237e5f7d8131017f15d60b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7ad09890c9f1dca3778b75b251f1d179",
         "region": "mx",
         "working_model_string": "CPH2913"
     },
@@ -17471,12 +17469,12 @@
     },
     {
         "model": "OPPO A7 Pro Max",
-        "version": "CPH2909_16.0.10.511(EX01)",
+        "version": "CPH2909_16.0.10.903(EX01)",
         "codename": "CPH2909",
         "rom_type": "OTA",
-        "size": "6373.73 MB",
-        "md5": "8267cc82c8c526add29317386c296b55",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=f0744cb47f06dd2e58da837312cf6277&p=f088224e016b1389a2bc96001236df60112a15927d35c0b82a48c780c9c4806517b66c4df45226b44408452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad215f77d8131017f1571ca&taste=0&supportDLTaste=0&mode=1&tr=manual&s=5431481371147667b958aaf670c0f95f",
+        "size": "6294.64 MB",
+        "md5": "31c93d3b35bf1f58ef9952da2acf0385",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=1e218a6649393d0428cb098a3e4bc602&p=f088224e01691388adbc970116348367417b11c77a32c0e9294ec7899bc1843140e0621ff4057db41359452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b19f8b7350d39017fff6e41&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cd27ac6a203d42cd3126c41d619f40f9",
         "region": "my",
         "working_model_string": "CPH2909"
     },
@@ -17493,12 +17491,12 @@
     },
     {
         "model": "OPPO A7 Pro Max",
-        "version": "CPH2909_16.0.10.511(EX01)",
+        "version": "CPH2909_16.0.10.903(EX01)",
         "codename": "CPH2909",
         "rom_type": "OTA",
-        "size": "6366.66 MB",
-        "md5": "fd6804edabb8f3ebdfadb5e8298d9639",
-        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=17cfba07f32d042ae4505280c35c1c27&p=f088224e016b1389a2bcc6034a60d361402a15947b62c0bf2c4b9e849b92806516e16d4df9567cb6165f452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad215f7350d39017fff1322&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ae6a26ac0cbf9757a64a5244e6edb6b5",
+        "size": "6273.37 MB",
+        "md5": "ac9bf82ae2d88cc887ea3e64327c3808",
+        "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=82b594388e1744ad323528e5fc564708&p=f088224e01691388adbc9a5344368034117d16947833c0ba2e4e9e84999fd5671bea671fa8067fb3460d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b19f8b7350d39017fff6e40&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0d9ab6698ccd69459c53de30fb33c252",
         "region": "id",
         "working_model_string": "CPH2909"
     },
@@ -18182,12 +18180,12 @@
     },
     {
         "model": "OPPO Pad 4 Pro",
-        "version": "OPD2409_17.0.0.103(CN01)",
+        "version": "OPD2409_17.0.1.200(CN01)",
         "codename": "OPD2409",
         "rom_type": "OTA",
-        "size": "8115.44 MB",
-        "md5": "933bcb0bc0f1614e2fe8387a6ad5baef",
-        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=513b1d53a7a74026c89ea254a9a562e8&p=a6c78fdd3654888a3ccedfa84ac967319574a9b74c6054f286ba00be95200797ebe96489e37f3474b439d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1226427d8131017f15c2fe&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a362dde41583b34cc94ab7731e1dcfb3",
+        "size": "8330.69 MB",
+        "md5": "0cf1a1be75916cc3239ce9a15194f79b",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=9c1f914b3858e193ed3d09b14d156571&p=a6c78fdd3657888a3ecedfad16983532c576f5b41f6454f485ba00bec7200496edbb33d8e62c6676bd32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b23a04a350d39017fff774c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=1f4b45817ea7853b4a8f3d21b310a14a",
         "region": "cn"
     },
     {
@@ -18479,5 +18477,35 @@
         "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=045502fe5ad95bd1041fdc96875de359&p=a6c78fdd3654888a30cedda94a9c6330c226feb4423054f783ef00bec22f0596ecee33d8e77b3524b932d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0954007d8131017f15b992&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8d456c8f09ad5eb362b0c8c2f43640f8",
         "region": "cn",
         "working_model_string": "OPD2417"
+    },
+    {
+        "model": "OPPO Find X2 Pro",
+        "version": "CPH2025_13.1.0.600(EX01)",
+        "codename": "CPH2025",
+        "rom_type": "OTA",
+        "size": "5424.87 MB",
+        "md5": "3b28f89345c33a8b705541dec47b647d",
+        "url": "https://gauss-componentotamanual.allawnofs.com/remove-2ec6a60ea63206553f398a473e907c83/component-ota/25/10/15/8d1554489f5e47ac8f622355bd3f4ec2.zip",
+        "region": "eg"
+    },
+    {
+        "model": "一加 Turbo 7 国行版",
+        "version": "PYN110_17.0.2.306(CN01)",
+        "codename": "PYN110",
+        "rom_type": "OTA",
+        "size": "7049.41 MB",
+        "md5": "e24752e133f53d1d2359efd48cafcb10",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=fbecc24bc7c5c32e16103910c978e47e&p=a6c78fdd3657888b3dced5a9149b64679673ffe54a6e54f1d4be5bebc720039ae8bd6a8db37a622fbb33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1ff3db350d39017fff72c0&taste=0&supportDLTaste=0&mode=1&tr=manual&s=389cf5e1bc7d15a91ae52c9818f4a4b0",
+        "region": "cn"
+    },
+    {
+        "model": "一加 Turbo 7 Pro 国行版",
+        "version": "PYP110_17.0.2.301(CN01)",
+        "codename": "PYP110",
+        "rom_type": "OTA",
+        "size": "9119.98 MB",
+        "md5": "308902e6a367511bef38c2bf6196c1c2",
+        "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=3ef579c729bc02fcbcfe8edc8f19ac2d&p=a6c78fdd3657888b38ced9fc449937619676f4e94d6e54f1d1ec00be902b579bbcbc6a89b47d3026ec68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1bef0e7d8131017f15d00f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=19504aeb23e8494cb7296573c378650d",
+        "region": "cn"
     }
 ]
